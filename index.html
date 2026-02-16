@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Website Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>Website Builder</h2>
+
+        <div class="buttons">
+            <button id="addHeader">+ Header</button>
+            <button id="addAbout">+ About</button>
+            <button id="addGallery">+ Gallery</button>
+            <button id="addContact">+ Contact</button>
+        </div>
+
+        <hr>
+
+        <label>Culoare site</label>
+        <input type="color" id="colorPicker">
+
+        <hr>
+
+<h3>Text Settings</h3>
+
+<hr>
+
+<h3>Text Style</h3>
+
+<label>Culoare text</label>
+<input type="color" id="textColor">
+
+<div class="toolbar">
+    <button id="boldBtn">B</button>
+    <button id="leftBtn">⯇</button>
+    <button id="centerBtn">≡</button>
+    <button id="rightBtn">⯈</button>
+</div>
+
+<hr>
+
+<h3>Section Background</h3>
+<input type="text" id="bgImage" placeholder="Link imagine...">
+<button id="applyBg">Apply Background</button>
+
+
+<label>Font size</label>
+<input type="range" id="fontSize" min="12" max="72">
+
+<label>Font family</label>
+<select id="fontFamily">
+    <option value="Arial">Arial</option>
+    <option value="Georgia">Georgia</option>
+    <option value="Verdana">Verdana</option>
+    <option value="Tahoma">Tahoma</option>
+    <option value="Courier New">Courier</option>
+</select>
+
+
+
+        <button class="download">Download HTML</button>
+
+        <button id="saveSite" class="download" style="background:#f59e0b;margin-top:10px">
+    Save Project
+</button>
+
+    </aside>
+
+
+    <!-- PREVIEW -->
+    <main class="preview">
+        <iframe id="siteFrame"></iframe>
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
